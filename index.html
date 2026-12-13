@@ -45,20 +45,42 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 .hbtn{flex:1 1 100%;justify-content:center}
 #chips{flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(-1*clamp(20px,4vw,56px));padding:0 clamp(20px,4vw,56px) 10px}
 #chips button{flex:none;scroll-snap-align:start}
-#wall,#jewel{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
-#photos{column-width:auto!important;column-count:2;column-gap:10px!important}
-#photos>div{margin-bottom:10px!important}
+#wall{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
 .vc .vs{padding:40px 10px 10px!important}
 .vc .vt{font-size:13px!important}
 .vc .vl{font-size:9px!important;letter-spacing:.1em!important}
 .vc .pl{width:32px!important;height:32px!important;top:8px!important;left:8px!important}
 .vc .vd{top:8px!important;right:8px!important;padding:4px 8px!important;font-size:11px!important}
 .sv{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin:0 calc(-1*clamp(20px,4vw,56px));padding:0 clamp(20px,4vw,56px) 8px}
-.sv figure{flex:0 0 68%!important;scroll-snap-align:start;min-width:0}
-.ed figure{flex:1 1 140px!important}
-.ed figure:nth-child(odd){margin-top:0!important}
-.ed figure:nth-child(even){margin-top:32px!important}
+.sv figure{flex:0 0 62%!important;scroll-snap-align:start;min-width:0}
 #contact .cl{flex:1 1 100%!important}
+#results,#content,#modeling,#process,#words{padding-top:56px!important;padding-bottom:48px!important}
+#rates{padding-top:40px!important;padding-bottom:40px!important}
+#contact{padding-top:56px!important}
+.mt,#sports{margin-top:48px!important}
+.dm,.dd{display:none!important}
+.doors .door{min-height:0!important;gap:18px!important}
+.pp>div,.svc>div{flex:1 1 calc(50% - 16px)!important}
+[style*="font-size:72px"]{font-size:44px!important}
+.fv{max-width:220px!important}
+.hp{max-width:260px!important;margin:0 auto!important}
+.rb{aspect-ratio:1/1!important}
+#jewel{display:flex!important;overflow-x:auto;scroll-snap-type:x proximity;gap:10px!important;margin:0 calc(-1*clamp(20px,4vw,56px));padding:0 clamp(20px,4vw,56px) 8px}
+#jewel>a{flex:0 0 42%;scroll-snap-align:start}
+#photos{display:flex!important;overflow-x:auto;scroll-snap-type:x proximity;column-width:auto!important;gap:10px!important;align-items:flex-start;margin:32px calc(-1*clamp(20px,4vw,56px)) 0!important;padding:0 clamp(20px,4vw,56px) 8px}
+#photos>div{flex:0 0 150px;margin:0!important;scroll-snap-align:start}
+.ed{flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x proximity;gap:12px!important;margin:32px calc(-1*clamp(20px,4vw,56px)) 0!important;padding:0 clamp(20px,4vw,56px) 8px}
+.ed figure{flex:0 0 58%!important;margin-top:0!important;scroll-snap-align:start}
+.tm{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin:32px calc(-1*clamp(20px,4vw,56px)) 0!important;padding:0 clamp(20px,4vw,56px) 8px}
+.tm figure{flex:0 0 84%!important;scroll-snap-align:start;border:1px solid var(--ink-text)!important;padding:20px 18px 22px!important}
+.tm blockquote{font-size:17px!important;line-height:1.45!important}
+.cimg{max-width:220px!important}
+.pp>div>div:last-child{display:none!important}
+.pp>div{padding:16px 0 20px!important}
+.svc p{display:none!important}
+.svc>div{padding:16px 0 18px!important}
+.stp{flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin:24px calc(-1*clamp(20px,4vw,56px)) 0!important;padding:0 clamp(20px,4vw,56px) 8px}
+.stp>div{flex:0 0 78%!important;scroll-snap-align:start;border:1px solid var(--gold)!important;padding:18px!important}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mq{animation:none}.vc img,.dimg,.door{transition:none}}
 </style>
@@ -133,7 +155,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   <a class="door" href="#content" style="flex:1 1 520px;min-height:760px;position:relative;overflow:hidden;background:var(--ink);color:var(--ivory);display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:clamp(28px,4vw,64px)">
     <div>
       <p style="margin:0;font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)">01 / Videos, ads &amp; photo content</p>
-      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px">
+      <div class="dm" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px">
         <div style="overflow:hidden;aspect-ratio:3/4"><img class="dimg" src="Lara-Stiegler-UGC-Website/img/v_c1.jpg" alt="" style="display:block;width:100%;height:100%;object-fit:cover"></div>
         <div style="overflow:hidden;aspect-ratio:3/4;margin-top:36px"><img class="dimg" src="Lara-Stiegler-UGC-Website/img/v_x2.jpg" alt="" style="display:block;width:100%;height:100%;object-fit:cover"></div>
         <div style="overflow:hidden;aspect-ratio:3/4"><img class="dimg" src="Lara-Stiegler-UGC-Website/img/v_g1.jpg" alt="" style="display:block;width:100%;height:100%;object-fit:cover"></div>
@@ -141,7 +163,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
     </div>
     <div>
       <h2 style="margin:0;font-family:var(--display);font-weight:400;font-size:clamp(44px,5.6vw,88px);line-height:.95;letter-spacing:-.01em">Content <em style="color:var(--gold)">Creation</em></h2>
-      <p style="margin:20px 0 0;max-width:460px;font-size:18px;font-weight:300;line-height:1.55;color:var(--body-dark)">UGC videos, ads and photo content that is hook-led, authentic and built to convert.</p>
+      <p class="dd" style="margin:20px 0 0;max-width:460px;font-size:18px;font-weight:300;line-height:1.55;color:var(--body-dark)">UGC videos, ads and photo content that is hook-led, authentic and built to convert.</p>
       <p style="margin:14px 0 0;font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)">43 films · beauty · fashion · food · travel · apps · real estate</p>
       <span style="display:inline-flex;align-items:center;gap:12px;margin-top:28px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)">Watch the films <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 6h16M12 1l5 5-5 5"/></svg></span>
     </div>
@@ -149,7 +171,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   <a class="door" href="#modeling" style="flex:1 1 520px;min-height:760px;position:relative;overflow:hidden;background:var(--ivory);color:var(--ink-text);display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:clamp(28px,4vw,64px)">
     <div>
       <p style="margin:0;font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep)">02 / Model &amp; content shoots</p>
-      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px">
+      <div class="dm" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px">
         <div style="overflow:hidden;aspect-ratio:3/4"><img class="dimg" src="Lara-Stiegler-UGC-Website/img/svc1.jpg" alt="" style="display:block;width:100%;height:100%;object-fit:cover"></div>
         <div style="overflow:hidden;aspect-ratio:3/4;margin-top:36px"><img class="dimg" src="Lara-Stiegler-UGC-Website/img/v_b2.jpg" alt="" style="display:block;width:100%;height:100%;object-fit:cover"></div>
         <div style="overflow:hidden;aspect-ratio:3/4"><img class="dimg" src="Lara-Stiegler-UGC-Website/img/svc2.jpg" alt="" style="display:block;width:100%;height:100%;object-fit:cover"></div>
@@ -157,7 +179,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
     </div>
     <div>
       <h2 style="margin:0;font-family:var(--display);font-weight:400;font-size:clamp(44px,5.6vw,88px);line-height:.95;letter-spacing:-.01em">Modeling <em style="color:var(--gold-deep)">Shoots</em></h2>
-      <p style="margin:20px 0 0;max-width:460px;font-size:18px;font-weight:400;line-height:1.55;color:var(--body-ivory)">Model and content shoots for jewelry, fashion, beauty and sports brands, campaign-ready on camera.</p>
+      <p class="dd" style="margin:20px 0 0;max-width:460px;font-size:18px;font-weight:400;line-height:1.55;color:var(--body-ivory)">Model and content shoots for jewelry, fashion, beauty and sports brands, campaign-ready on camera.</p>
       <p style="margin:14px 0 0;font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-ivory)">5 jewelry films · 3 sports films · editorial portraits · stage presence</p>
       <span style="display:inline-flex;align-items:center;gap:12px;margin-top:28px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep)">See the shoots <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 6h16M12 1l5 5-5 5"/></svg></span>
     </div>
@@ -179,8 +201,8 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
       <div><div style="font-family:var(--display);font-size:clamp(44px,4.6vw,68px);line-height:1">2.4M <span style="font-size:13px;font-family:'Jost',sans-serif;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--muted-ivory)">views</span></div><div style="margin-top:8px;font-size:16px;color:var(--body-ivory)">139.8K interactions · 1.2K new followers</div></div>
     </div>
   </div>
-  <p style="margin:72px 0 0;font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep)">Post performance</p>
-  <div style="display:flex;flex-wrap:wrap;gap:0 32px;margin-top:20px">
+  <p class="mt" style="margin:72px 0 0;font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep)">Post performance</p>
+  <div class="pp" style="display:flex;flex-wrap:wrap;gap:0 32px;margin-top:20px">
     <div style="flex:1 1 220px;border-top:1px solid var(--ink-text);padding:20px 0 28px"><div style="font-family:var(--display);font-size:clamp(44px,4.4vw,64px);line-height:1">87K</div><div style="margin:8px 0 12px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-ivory)">likes</div><div style="font-size:15px;line-height:1.6;color:var(--body-ivory)">798 comments<br>2K reposts<br>8.2K saves</div></div>
     <div style="flex:1 1 220px;border-top:1px solid var(--ink-text);padding:20px 0 28px"><div style="font-family:var(--display);font-size:clamp(44px,4.4vw,64px);line-height:1">256K</div><div style="margin:8px 0 12px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-ivory)">views</div><div style="font-size:15px;line-height:1.6;color:var(--body-ivory)">10K likes<br>125 comments · 2 reposts<br>1.2K saves</div></div>
     <div style="flex:1 1 220px;border-top:1px solid var(--ink-text);padding:20px 0 28px"><div style="font-family:var(--display);font-size:clamp(44px,4.4vw,64px);line-height:1">47K</div><div style="margin:8px 0 12px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-ivory)">likes</div><div style="font-size:15px;line-height:1.6;color:var(--body-ivory)">136 comments<br>2.6K reposts<br>2.8K saves</div></div>
@@ -203,7 +225,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   </div>
 
   <div id="featured" style="margin-top:64px;display:flex;flex-wrap:wrap;gap:40px clamp(32px,5vw,80px);align-items:center;padding:clamp(24px,4vw,56px);background:var(--ink-2);border:1px solid var(--line)">
-    <div style="flex:0 1 360px;width:100%;max-width:360px;margin:0 auto">
+    <div class="fv" style="flex:0 1 360px;width:100%;max-width:360px;margin:0 auto">
       <video controls playsinline preload="none" poster="Lara-Stiegler-UGC-Website/img/p_v1.jpg" src="Lara-Stiegler-UGC-Website/vid/v1.mp4" aria-label="New film: Travel hack, flying first class, 34 seconds" style="display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000"></video>
     </div>
     <div style="flex:1 1 360px">
@@ -222,12 +244,13 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   </div>
 
   <div id="wall" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px;margin-top:32px"></div>
+  <button id="more" type="button" style="display:none;width:100%;margin-top:14px;padding:17px;border:1px solid var(--gold);background:transparent;color:var(--gold);font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;cursor:pointer">Show all films</button>
   <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-top:24px">
     <p style="margin:0;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)"><span id="count"></span> · tap any film to play</p>
     <a class="ln" href="https://www.laraastiegler.com/ugc-video-library" style="padding:12px 0;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)">Open the full video library →</a>
   </div>
 
-  <div style="margin-top:104px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px;padding-bottom:24px;border-bottom:1px solid var(--line)">
+  <div class="mt" style="margin-top:104px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px;padding-bottom:24px;border-bottom:1px solid var(--line)">
     <h3 style="margin:0;font-family:var(--display);font-weight:400;font-size:clamp(34px,4vw,60px);line-height:1">Product <em style="color:var(--gold)">&amp;</em> lifestyle photography</h3>
     <p style="margin:0;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)">Styled · lifestyle · product shots · UGC · carousel</p>
   </div>
@@ -254,9 +277,9 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   </div>
 
   <!-- Jewelry campaign -->
-  <div style="margin-top:80px;display:flex;flex-wrap:wrap;gap:40px 56px;align-items:stretch">
+  <div class="mt" style="margin-top:80px;display:flex;flex-wrap:wrap;gap:40px 56px;align-items:stretch">
     <div style="flex:1 1 420px;max-width:620px">
-      <a class="vc" href="https://www.laraastiegler.com/ugc-video-library?v=b2" aria-label="Watch Ruby collection (0:35) in a new tab" style="position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#1A1612">
+      <a class="vc rb" href="https://www.laraastiegler.com/ugc-video-library?v=b2" aria-label="Watch Ruby collection (0:35) in a new tab" style="position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#1A1612">
         <img src="Lara-Stiegler-UGC-Website/img/v_b2.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
         <span style="position:absolute;left:0;right:0;bottom:0;padding:72px 24px 24px;background:linear-gradient(rgba(11,10,9,0),rgba(11,10,9,.85))">
           <span style="display:block;font-family:var(--display);font-size:32px;color:#fff;line-height:1.1">Ruby collection</span>
@@ -291,7 +314,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   </div>
 
   <!-- Editorial -->
-  <div style="margin-top:112px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px;padding-bottom:24px;border-bottom:1px solid var(--ink-text)">
+  <div class="mt" style="margin-top:112px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px;padding-bottom:24px;border-bottom:1px solid var(--ink-text)">
     <h3 style="margin:0;font-family:var(--display);font-weight:400;font-size:clamp(34px,4vw,60px);line-height:1">Editorial <em style="color:var(--gold-deep)">&amp;</em> lifestyle</h3>
     <p style="margin:0;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-ivory)">Studio · spotlight · beach</p>
   </div>
@@ -303,7 +326,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   </div>
 
   <!-- Presence -->
-  <div style="margin-top:112px;display:flex;flex-wrap:wrap;gap:48px 72px;align-items:center">
+  <div class="mt" style="margin-top:112px;display:flex;flex-wrap:wrap;gap:48px 72px;align-items:center">
     <div style="flex:1 1 420px">
       <p style="margin:0;font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep)">Presence</p>
       <h3 style="margin:14px 0 0;font-family:var(--display);font-weight:400;font-size:clamp(40px,4.8vw,72px);line-height:.98;letter-spacing:-.01em">Presence you <em style="color:var(--gold-deep)">can’t fake.</em></h3>
@@ -323,18 +346,18 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <div style="max-width:1440px;margin:0 auto;padding:0 clamp(20px,4vw,56px)">
   <p style="margin:0;font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)">What Lara creates</p>
   <h2 style="margin:16px 0 0;font-family:var(--display);font-weight:400;font-size:clamp(44px,6vw,92px);line-height:.98;letter-spacing:-.01em">Four ways to <em style="color:var(--gold)">elevate</em> your brand.</h2>
-  <div style="display:flex;flex-wrap:wrap;gap:0 32px;margin-top:48px">
+  <div class="svc" style="display:flex;flex-wrap:wrap;gap:0 32px;margin-top:48px">
     <div style="flex:1 1 240px;border-top:1px solid var(--muted-ivory);padding:22px 0 32px"><div style="font-family:var(--display);font-style:italic;font-size:28px;color:var(--gold)">01</div><div style="margin-top:12px;font-size:20px;font-weight:500">UGC videos &amp; ads</div><p style="margin:10px 0 0;font-size:16px;line-height:1.6;color:var(--muted)">Organic and paid — concepts, scripting, filming, editing and voiceover.</p></div>
     <div style="flex:1 1 240px;border-top:1px solid var(--muted-ivory);padding:22px 0 32px"><div style="font-family:var(--display);font-style:italic;font-size:28px;color:var(--gold)">02</div><div style="margin-top:12px;font-size:20px;font-weight:500">Product photography</div><p style="margin:10px 0 0;font-size:16px;line-height:1.6;color:var(--muted)">Styled, lifestyle, product shots, UGC and carousel.</p></div>
     <div style="flex:1 1 240px;border-top:1px solid var(--muted-ivory);padding:22px 0 32px"><div style="font-family:var(--display);font-style:italic;font-size:28px;color:var(--gold)">03</div><div style="margin-top:12px;font-size:20px;font-weight:500">Shootings</div><p style="margin:10px 0 0;font-size:16px;line-height:1.6;color:var(--muted)">Model and content shoots for your brand.</p></div>
     <div style="flex:1 1 240px;border-top:1px solid var(--muted-ivory);padding:22px 0 32px"><div style="font-family:var(--display);font-style:italic;font-size:28px;color:var(--gold)">04</div><div style="margin-top:12px;font-size:20px;font-weight:500">Add-ons</div><p style="margin:10px 0 0;font-size:16px;line-height:1.6;color:var(--muted)">Raw footage, hook variations, usage rights, whitelisting and express delivery.</p></div>
   </div>
 
-  <div style="margin-top:96px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px">
+  <div class="mt" style="margin-top:96px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 48px">
     <h3 style="margin:0;font-family:var(--display);font-weight:400;font-size:clamp(34px,4vw,60px);line-height:1">Three simple <em style="color:var(--gold)">steps.</em></h3>
     <p style="margin:0;font-size:13px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)">Standard turnaround within 48 hours · Express under 24 hours</p>
   </div>
-  <div style="display:flex;flex-wrap:wrap;gap:40px 32px;margin-top:40px">
+  <div class="stp" style="display:flex;flex-wrap:wrap;gap:40px 32px;margin-top:40px">
     <div style="flex:1 1 280px;border-top:1px solid var(--gold);padding-top:24px">
       <div style="font-family:var(--display);font-style:italic;font-size:72px;line-height:1;color:var(--gold)">1</div>
       <div style="margin-top:16px;font-size:13px;font-weight:500;letter-spacing:.26em;text-transform:uppercase">Activating</div>
@@ -359,7 +382,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <div style="max-width:1440px;margin:0 auto;padding:0 clamp(20px,4vw,56px)">
   <p style="margin:0;font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep)">Client words</p>
   <h2 style="margin:16px 0 0;font-family:var(--display);font-weight:400;font-size:clamp(44px,6vw,92px);line-height:.98;letter-spacing:-.01em">What my clients <em style="color:var(--gold-deep)">say.</em></h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 56px;margin-top:56px">
+  <div class="tm" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 56px;margin-top:56px">
     <figure style="margin:0;border-top:1px solid var(--ink-text);padding:28px 0 44px"><blockquote style="margin:0;font-family:var(--display);font-style:italic;font-size:clamp(20px,1.9vw,26px);line-height:1.4">It was a pleasure collaborating with you, Lara. You have a really strong presence on camera and you know exactly how to communicate brand value in an authentic way. The final videos performed very well and matched our aesthetic perfectly.</blockquote><figcaption style="margin-top:20px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-ivory)">Brand partner</figcaption></figure>
     <figure style="margin:0;border-top:1px solid var(--ink-text);padding:28px 0 44px"><blockquote style="margin:0;font-family:var(--display);font-style:italic;font-size:clamp(20px,1.9vw,26px);line-height:1.4">Lara is extremely professional and easy to work with. She delivered clean, high-converting UGC that we were able to use across multiple platforms. Her understanding of social media trends makes her a valuable creator.</blockquote><figcaption style="margin-top:20px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-ivory)">Brand partner</figcaption></figure>
     <figure style="margin:0;border-top:1px solid var(--ink-text);padding:28px 0 44px"><blockquote style="margin:0;font-family:var(--display);font-style:italic;font-size:clamp(20px,1.9vw,26px);line-height:1.4">Hey Lara! Working with you was an amazing experience. You really understood our brand vision immediately and delivered high-quality content that felt authentic and premium. Communication was smooth and professional throughout the entire process. We’d love to collaborate again.</blockquote><figcaption style="margin-top:20px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-ivory)">Brand partner</figcaption></figure>
@@ -406,7 +429,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
       </div>
       <a href="mailto:contact@ugcbylarastiegler.com?subject=Project%20inquiry" style="display:inline-flex;align-items:center;gap:12px;margin-top:36px;background:var(--gold);color:var(--ink);padding:20px 34px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;border:1px solid var(--gold)">Start a project <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 6h16M12 1l5 5-5 5"/></svg></a>
     </div>
-    <div style="flex:0 1 460px;max-width:100%;margin-left:auto;margin-right:auto">
+    <div class="cimg" style="flex:0 1 460px;max-width:100%;margin-left:auto;margin-right:auto">
       <div style="border:1px solid var(--gold);border-bottom:0;border-radius:999px 999px 0 0;padding:10px 10px 0">
         <img src="Lara-Stiegler-UGC-Website/img/contact.jpg" alt="Lara Stiegler in a white gown, speaking on stage" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:999px 999px 0 0">
       </div>
@@ -524,10 +547,18 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   chipsEl.innerHTML = groups.map(function (g) {
     return '<button type="button" id="f-' + g.key + '" data-k="' + g.key + '" aria-pressed="false" style="' + OFF + '">' + esc(g.label) + ' <span style="margin-left:6px;opacity:.7">' + g.n + '</span></button>';
   }).join('');
+  var moreEl = document.getElementById('more');
+  var mq = window.matchMedia('(max-width: 700px)');
+  var curKey = 'hl', expanded = false, LIMIT = 6;
   function show(key) {
+    curKey = key;
     var list = key === 'hl' ? HL : key === 'all' ? CONTENT : CONTENT.filter(function (v) { return v.g === key; });
-    wallEl.innerHTML = list.map(function (v) { return card(v, false); }).join('');
-    countEl.textContent = key === 'hl' ? 'Showing ' + list.length + ' highlights' : 'Showing ' + list.length + ' films';
+    var limit = mq.matches && !expanded ? LIMIT : list.length;
+    var label = key === 'hl' ? 'highlights' : 'films';
+    wallEl.innerHTML = list.slice(0, limit).map(function (v) { return card(v, false); }).join('');
+    countEl.textContent = 'Showing ' + Math.min(limit, list.length) + (limit < list.length ? ' of ' + list.length : '') + ' ' + label;
+    moreEl.style.display = limit < list.length ? 'block' : 'none';
+    moreEl.textContent = 'Show all ' + list.length + ' ' + label;
     Array.prototype.forEach.call(chipsEl.children, function (b) {
       var on = b.getAttribute('data-k') === key;
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -536,8 +567,11 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   }
   chipsEl.addEventListener('click', function (e) {
     var b = e.target.closest('button');
-    if (b) show(b.getAttribute('data-k'));
+    if (b) { expanded = false; show(b.getAttribute('data-k')); }
   });
+  moreEl.addEventListener('click', function () { expanded = true; show(curKey); });
+  if (mq.addEventListener) mq.addEventListener('change', function () { show(curKey); });
+  else if (mq.addListener) mq.addListener(function () { show(curKey); });
   document.getElementById('jewel').innerHTML = JEW.map(function (v) { return card(v, true); }).join('');
   document.getElementById('photos').innerHTML = PH.map(function (p) {
     return '<div style="break-inside:avoid;margin-bottom:14px"><img src="Lara-Stiegler-UGC-Website/img/' + p[0] + '.jpg" alt="' + esc(p[1]) + '" width="700" height="' + DIMS[p[0]] + '" style="display:block;width:100%;height:auto"></div>';
