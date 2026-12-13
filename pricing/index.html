@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Private rates</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0A09;--ink-2:#14110E;--ivory:#EFE8DC;--gold:#C9A96B;--muted:#A39A8D;--line:#2B2620;--display:'Bodoni Moda',Didot,'Times New Roman',serif;--body:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--ivory);font-family:var(--body);font-weight:300;line-height:1.5}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.top{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto;padding:24px clamp(20px,4vw,40px)}
+.top a{font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;padding:12px 0}
+.top a:hover{color:var(--gold)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 clamp(20px,4vw,40px) 72px}
+.eyebrow{margin:0;font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+h1{margin:16px 0 0;font-family:var(--display);font-weight:400;font-size:clamp(48px,8vw,104px);line-height:.95;letter-spacing:-.015em}
+h2{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(30px,3.4vw,44px);line-height:1.05;padding-bottom:14px;border-bottom:1px solid var(--ivory)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,6vw,80px);margin-top:48px}
+.cols.tight{margin-top:0}
+.col section+section{margin-top:56px}
+.extras{margin-top:56px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);font-size:19px}
+.rows b{font-weight:500;white-space:nowrap}
+.rows em{font-style:normal;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-left:8px}
+.note{margin:14px 0 0;font-size:16px;color:var(--muted)}
+.cta{margin:56px 0 0}
+.cta a{display:inline-block;background:var(--gold);color:var(--ink);padding:18px 30px;font-size:12px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;text-decoration:none}
+.gate{max-width:520px;margin:0 auto;padding:clamp(32px,8vw,96px) clamp(20px,4vw,40px) 96px}
+.gate h1{font-size:clamp(44px,9vw,76px)}
+.gate p{color:var(--muted);font-size:17px}
+.gate form{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:flex-end}
+.gate label{flex:1 1 100%;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.gate input{flex:1 1 200px;min-width:0;padding:16px 18px;background:transparent;border:1px solid var(--muted);color:var(--ivory);font:400 18px var(--body);letter-spacing:.12em}
+.gate button{padding:17px 30px;background:var(--gold);color:var(--ink);border:1px solid var(--gold);font:500 12px var(--body);letter-spacing:.22em;text-transform:uppercase;cursor:pointer}
+.gate button[disabled]{opacity:.6;cursor:wait}
+#err{min-height:1.6em;margin:14px 0 0;color:#E8A9A0}
+.help a{color:var(--ivory);border-bottom:1px solid var(--gold);text-decoration:none}
+@media(max-width:800px){.cols{grid-template-columns:1fr;margin-top:32px}.cols.tight .rows+.rows{margin-top:0}.col section+section{margin-top:40px}.extras{margin-top:40px}.rows li{font-size:17px;padding:16px 0}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Page"><a href="../">&larr; Portfolio</a><a href="../">Lara Stiegler</a></nav>
+<main id="gate" class="gate">
+  <svg width="28" height="32" viewBox="0 0 28 32" fill="none" stroke="#C9A96B" stroke-width="1.5" aria-hidden="true"><rect x="3" y="13" width="22" height="16" rx="1"/><path d="M8 13V9a6 6 0 0112 0v4"/></svg>
+  <p class="eyebrow" style="margin-top:20px">Partner access</p>
+  <h1>Private rates</h1>
+  <p>Enter your access code to see packages, usage and add-ons.</p>
+  <form id="f" autocomplete="off">
+    <label for="code">Access code</label>
+    <input id="code" name="code" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+    <button id="go" type="submit">Unlock</button>
+  </form>
+  <p id="err" role="alert"></p>
+  <p class="help">No code yet? Request access at <a href="mailto:contact@ugcbylarastiegler.com?subject=Rate%20card%20access">contact@ugcbylarastiegler.com</a></p>
+</main>
+<main id="rates" class="wrap" hidden><div id="vault"></div></main>
+<script>
+(function () {
+  var ITER = 250000, SALT = 'a1f72WoUB5ef0Z7a1KvKhw==', IV = 's7RwXJY9mN2NjhNe', DATA = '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';
+  var form = document.getElementById('f'), input = document.getElementById('code'), err = document.getElementById('err'), go = document.getElementById('go');
+  function b64(s) { var bin = atob(s), u = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
+  async function open(code) {
+    var enc = new TextEncoder();
+    var mat = await crypto.subtle.importKey('raw', enc.encode(code), 'PBKDF2', false, ['deriveKey']);
+    var key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(SALT), iterations: ITER, hash: 'SHA-256' }, mat, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    var pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(IV) }, key, b64(DATA));
+    return new TextDecoder().decode(pt);
+  }
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    err.textContent = '';
+    if (!window.crypto || !crypto.subtle) { err.textContent = 'Please open this page over https in a current browser.'; return; }
+    go.disabled = true; go.textContent = 'Checking';
+    try {
+      var html = await open(input.value.trim());
+      document.getElementById('vault').innerHTML = html;
+      document.getElementById('gate').hidden = true;
+      document.getElementById('rates').hidden = false;
+      window.scrollTo(0, 0);
+    } catch (x) {
+      err.textContent = 'That code does not match. Please check it and try again.';
+      input.select();
+    }
+    go.disabled = false; go.textContent = 'Unlock';
+  });
+})();
+</script>
+</body>
+</html>
